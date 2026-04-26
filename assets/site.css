@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Marcellus&family=Noto+Sans+JP:wght@100;200;300;400;500;600;700;800;900&family=Orienta&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  --s-color-aa9e6eeb: #faf8f4ff;
+  --s-font-69a361a1: "Noto Sans JP", sans-serif;
+  --s-font-28b9f3f6: "Orienta", sans-serif;
+  --s-font-a1bc8aa7: "Lato", sans-serif;
+  --s-font-fdaba8aa: "Helvetica Now Display", "Helvetica Neue", Arial, sans-serif;
+  --s-font-90815c7e: "Poppins", sans-serif;
+  --s-font-6b877e65: "Marcellus", serif;
+}
+
+html {
+  background: #fff;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+.studio-clone {
+  min-height: 100dvh;
+}
+
+.loading {
+  align-items: center;
+  color: #333;
+  display: flex;
+  font-family: var(--s-font-69a361a1);
+  font-size: 14px;
+  height: 100dvh;
+  justify-content: center;
+}
+
+.studio-page {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  width: 100%;
+}
+
+.clone-node {
+  max-width: 100%;
+}
+
+.clone-node.text {
+  white-space: normal;
+}
+
+.clone-node.image-bg {
+  overflow: hidden;
+  position: relative;
+}
+
+.clone-node.image-bg::before {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: inherit;
+  content: "";
+  height: 100%;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  transition: inherit;
+  width: 100%;
+  z-index: 0;
+}
+
+.clone-node.image-bg > * {
+  position: relative;
+  z-index: 1;
+}
+
+img.clone-node {
+  display: block;
+  object-fit: contain;
+}
+
+.material-clone-icon {
+  font-family: "Material Icons";
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1;
+  text-transform: none;
+  white-space: nowrap;
+  word-wrap: normal;
+  -webkit-font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+}
+
+.brand-clone-icon svg {
+  display: block;
+  height: 1em;
+  width: 1em;
+}
+
+.clone-link {
+  color: inherit;
+}
+
+.clone-checkbox {
+  accent-color: #557d70;
+}
+
+.modal-layer {
+  align-items: center;
+  background: rgba(0, 0, 0, 0.32);
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  padding: 0;
+  position: fixed;
+  z-index: 1000;
+}
+
+.modal-layer .clone-node {
+  max-height: calc(100dvh - 40px);
+}
